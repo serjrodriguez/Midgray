@@ -4,7 +4,7 @@ Exposímetro / Light Meter for iPhone, built with SwiftUI.
 
 Midgray uses the rear camera to measure the light of a scene and suggests the exposure (aperture, shutter speed and ISO) for a photograph.
 
-> First app of my iOS portfolio. Feature work for v1.0 is mostly in place; it is not on the App Store yet.
+> First app of my iOS portfolio. Feature work for v1.0 is mostly in place; it is in beta on TestFlight and not on the App Store yet.
 
 ## Features
 
@@ -23,7 +23,7 @@ Midgray uses the rear camera to measure the light of a scene and suggests the ex
 
 - Validate the readings against a reference meter or camera
 - Try the iPhone Duo layouts on real hardware (they have only run in the simulator)
-- App Store listing and TestFlight
+- App Store listing
 
 ## Tech
 
